@@ -6,3 +6,8 @@ if N>0:
 else:
     print("Negative")
     
+#2.Take an input number from the user and check whether it is even or odd.
+N=int(input("Enter Number:"))
+if N%2==0:
+    print("Even Number")
+print("Odd Number")
