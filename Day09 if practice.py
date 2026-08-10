@@ -10,4 +10,5 @@ else:
 N=int(input("Enter Number:"))
 if N%2==0:
     print("Even Number")
-print("Odd Number")
+else:
+    print("odd number")
